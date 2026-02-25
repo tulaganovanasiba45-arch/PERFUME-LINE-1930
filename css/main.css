@@ -52,6 +52,13 @@ html {
     display: none;
 }
 
+.window h4 {
+    text-align: center;
+    font-weight: 400px;
+    font-size: 24px;
+    color: blue;
+}
+
 .window form{
     width: 400px;
     height: 400px;
